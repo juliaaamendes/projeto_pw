@@ -182,3 +182,7 @@
     border-right-color: var(--border);
   }
 }
+
+.cm {
+  transform: rotate(90deg);
+}
