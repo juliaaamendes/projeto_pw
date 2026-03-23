@@ -27,7 +27,7 @@ function App() {
 
       <section id="next-steps">
         <div id="docs">
-         <img src={cm} width="50" id= "cm"/>
+         <img src={cm} width="50" class= "cm"/>
           <h2>Documentation</h2>
           <p>Your questions, answered</p>
           <ul>
