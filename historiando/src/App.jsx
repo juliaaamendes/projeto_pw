@@ -4,6 +4,7 @@ import viteLogo from './assets/vite.svg'
 import heroImg from './assets/hero.png'
 import R from './assets/R.png'
 import cm from './assets/cm.png'
+import RFE from './assets/RFE.png'
 import './App.css'
 
 function App() {
@@ -17,9 +18,9 @@ function App() {
         </div>
         <div>
           <h1>Rainbow Dash</h1>
-          <p>
-          Rainbow Dash é uma pônei Pégaso fêmea e uma das personagens principais de My Little Pony: A Amizade é Mágica. Ela mantém o clima e limpa os céus em Ponyville.
-          </p>
+          <p>Rainbow Dash é uma pônei Pégaso fêmea e uma das personagens principais de My Little Pony: </p>
+          <p>A Amizade é Mágica. Ela mantém o clima e limpa os céus em Ponyville.</p>
+          <br />
         </div>
       </section>
 
@@ -28,79 +29,20 @@ function App() {
       <section id="next-steps">
         <div id="docs">
          <img src={cm} width="50" class= "cm"/>
-          <h2>Documentation</h2>
-          <p>Your questions, answered</p>
-          <ul>
-            <li>
-              <a href="https://vite.dev/" target="_blank">
-                <img className="logo" src={viteLogo} alt="" />
-                Explore Vite
-              </a>
-            </li>
-            <li>
-              <a href="https://react.dev/" target="_blank">
-                <img className="button-icon" src={reactLogo} alt="" />
-                Learn more
-              </a>
-            </li>
-          </ul>
+          <h2>Cutie Mark</h2>
+          <p>Rainbow Dash menciona em Em Busca da Marca Especial que ela foi à primeira de sua classe a conseguir a sua bela marca. </p>
+          <p>Ela conta para as Pretendentes da Bela Marca em As Crônicas das Marcas a história de como ela conseguiu a sua bela marca. </p>
+          <p>Sua história se passa no acampamento de voo de verão, onde ela defende Fluttershy de alguns valentões, que a chamam de Rainbow "Crash", que também é o apelido que Spike usa em Rédea nas Fofocas. Um dos valentões, Hoops, já tem a sua bela marca enquanto Rainbow Dash e Fluttershy ainda não. </p>
+          <p>Ela desafia os dois valentões para uma corrida aérea e durante a corrida, ela descobre a sua paixão pela velocidade e por, em suas palavras, "ganhar". Ao cruzar um portão próximo ao chão, ela realiza seu primeiro Arco-íris Sônico, não só ganhando sua bela marca, mas também, inadvertidamente, permitindo que suas futuras amigas de Ponyville ganhassem as suas próprias belas marcas.</p>
         </div>
         <div id="social">
-          <svg className="icon" role="presentation" aria-hidden="true">
-            <use href="/icons.svg#social-icon"></use>
-          </svg>
-          <h2>Connect with us</h2>
-          <p>Join the Vite community</p>
-          <ul>
-            <li>
-              <a href="https://github.com/vitejs/vite" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#github-icon"></use>
-                </svg>
-                GitHub
-              </a>
-            </li>
-            <li>
-              <a href="https://chat.vite.dev/" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#discord-icon"></use>
-                </svg>
-                Discord
-              </a>
-            </li>
-            <li>
-              <a href="https://x.com/vite_js" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#x-icon"></use>
-                </svg>
-                X.com
-              </a>
-            </li>
-            <li>
-              <a href="https://bsky.app/profile/vite.dev" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#bluesky-icon"></use>
-                </svg>
-                Bluesky
-              </a>
-            </li>
-          </ul>
+        <img src={RFE} width="50"/>
+          <h2>Friendship Element:</h2>
+          <h3>Lealdade</h3>
+          <p>Os shadowbolts testam a lealdade de Rainbow Dash.</p>
+          <p>Em A Amizade é Mágica, Parte 2, Nightmare Moon testa a lealdade de Rainbow Dash, criando uma ilusão de uma equipe de voo de elite chamado de "Shadowbolts".</p>
+          <p>Os Shadowbolts oferecem a Rainbow Dash uma posição entre eles, desde que ela abandone suas amigas e sua busca para encontrar os Elementos da Harmonia.</p>
+          <p>Rainbow Dash opta por ficar com as amigas. Quando elas enfrentam Nightmare Moon no Castelo Real das Duas Irmãs, Twilight Sparkle declara que Rainbow Dash representa o espírito da lealdade.</p>
         </div>
       </section>
 
