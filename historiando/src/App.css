@@ -131,8 +131,28 @@
       box-shadow: var(--shadow);
     }
     .button-icon {
-      height: 18px;
-      width: 18px;
+      height: 24px;
+      width: 24px;
+      margin-right: 8px;
+      border-radius: 50%; /* Deixa o ícone circular */
+      object-fit: cover; /* Garante que a imagem se ajuste ao tamanho */
+    }
+    
+    #social a {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      text-decoration: none;
+      color: var(--text-h);
+      font-size: 16px;
+      background: var(--social-bg);
+      padding: 6px 12px;
+      border-radius: 6px;
+      transition: box-shadow 0.3s;
+    }
+    
+    #social a:hover {
+      box-shadow: var(--shadow);
     }
   }
 
